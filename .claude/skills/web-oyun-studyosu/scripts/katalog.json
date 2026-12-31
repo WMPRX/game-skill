@@ -1,0 +1,27 @@
+{
+  "tarih": "2026-12-31",
+  "threeSurumleri": ["0.188.0", "0.187.0", "0.186.0", "0.185.1"],
+  "projeler": {
+    "three": { "ad": "Three.js", "depo": "mrdoob/three.js", "npm": "three", "lisans": "MIT", "kaynak": "motorlar.md" },
+    "playcanvas": { "ad": "PlayCanvas", "depo": "playcanvas/engine", "npm": "playcanvas", "surum": "2.25.0", "lisans": "MIT", "kaynak": "motorlar.md" },
+    "babylon": { "ad": "Babylon.js", "depo": "BabylonJS/Babylon.js", "npm": "@babylonjs/core", "surum": "9.40.0", "lisans": "Apache-2.0", "kaynak": "motorlar.md" },
+    "littlejs": { "ad": "LittleJS", "depo": "KilledByAPixel/LittleJS", "npm": "littlejsengine", "surum": "1.31.11", "lisans": "MIT", "kaynak": "motorlar.md" },
+    "q1k3": { "ad": "Q1K3", "depo": "phoboslab/q1k3", "npm": null, "lisans": "MIT", "kaynak": "motorlar.md", "tur": "örnek kod" },
+    "wfc": { "ad": "WaveFunctionCollapse", "depo": "mxgmn/WaveFunctionCollapse", "npm": "wavefunctioncollapse", "surum": "2.1.0", "lisans": "MIT", "kaynak": "dunya.md", "not": "Asıl depo C#; npm paketi kchapelier'in JS uyarlaması." },
+    "eztree": { "ad": "EZ-Tree", "depo": "dgreenheck/ez-tree", "npm": "@dgreenheck/ez-tree", "surum": "1.1.0", "lisans": "MIT", "kaynak": "dunya.md", "three": { "min": "0.167.0" } },
+    "arazi": { "ad": "Procedural Terrains", "depo": "ZyFou/ProceduralTerrains", "npm": "procedural-terrains", "surum": "2.1.0", "lisans": "MIT", "kaynak": "dunya.md", "three": { "min": "0.185.1", "ust": "0.186.0" } },
+    "spark": { "ad": "Spark", "depo": "sparkjsdev/spark", "npm": "@sparkjsdev/spark", "surum": "2.5.0", "lisans": "MIT", "kaynak": "dunya.md", "three": { "min": "0.180.0" } },
+    "lygia": { "ad": "LYGIA", "depo": "patriciogonzalezvivo/lygia", "npm": "lygia", "surum": "1.4.1", "lisans": "Prosperity-3.0.0 / Patron", "ticariYasak": true, "kaynak": "gorsel.md", "gelistirme": ["vite-plugin-glsl@1.6.4"] },
+    "postprocessing": { "ad": "Postprocessing", "depo": "pmndrs/postprocessing", "npm": "postprocessing", "surum": "6.39.6", "lisans": "Zlib", "kaynak": "gorsel.md", "three": { "min": "0.168.0", "ust": "0.188.0" } },
+    "vfx": { "ad": "00GameDevs VFX", "depo": "00vchannel/00GameDevs-VFX-Library", "npm": "github:00vchannel/00GameDevs-VFX-Library#43f679e", "lisans": "MIT", "kaynak": "gorsel.md", "three": { "min": "0.186.0" } },
+    "akiskan": { "ad": "WebGL Fluid Simulation", "depo": "PavelDoGreat/WebGL-Fluid-Simulation", "npm": null, "lisans": "MIT", "kaynak": "gorsel.md", "tur": "örnek kod" },
+    "rapier3d": { "ad": "Rapier (3B)", "depo": "dimforge/rapier", "npm": "@dimforge/rapier3d-compat", "surum": "0.21.0", "lisans": "Apache-2.0", "kaynak": "oynanis.md" },
+    "rapier2d": { "ad": "Rapier (2B)", "depo": "dimforge/rapier", "npm": "@dimforge/rapier2d-compat", "surum": "0.21.0", "lisans": "Apache-2.0", "kaynak": "oynanis.md" },
+    "zzfx": { "ad": "ZzFX", "depo": "KilledByAPixel/ZzFX", "npm": "zzfx", "surum": "1.4.0", "lisans": "MIT", "kaynak": "oynanis.md" },
+    "kamera": { "ad": "Camera Controls", "depo": "yomotsu/camera-controls", "npm": "camera-controls", "surum": "3.1.2", "lisans": "MIT", "kaynak": "oynanis.md", "three": { "min": "0.126.1" } },
+    "anime": { "ad": "Anime.js", "depo": "juliangarnier/anime", "npm": "animejs", "surum": "5.1.0", "lisans": "MIT", "kaynak": "oynanis.md" },
+    "nipple": { "ad": "nipplejs", "depo": "yoannmoinet/nipplejs", "npm": "nipplejs", "surum": "1.0.4", "lisans": "MIT", "kaynak": "oynanis.md" },
+    "trystero": { "ad": "Trystero", "depo": "dmotz/trystero", "npm": "trystero", "surum": "0.27.1", "lisans": "MIT", "kaynak": "coklu-paylasim.md" },
+    "tekdosya": { "ad": "vite-plugin-singlefile", "depo": "richardtallent/vite-plugin-singlefile", "npm": "vite-plugin-singlefile", "surum": "2.3.4", "lisans": "MIT", "kaynak": "coklu-paylasim.md", "gelistirmeMi": true }
+  }
+}

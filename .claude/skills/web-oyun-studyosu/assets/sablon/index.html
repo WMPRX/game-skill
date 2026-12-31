@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Küre Avı</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1020; color: #eaf6ff; font: 600 18px system-ui, sans-serif; }
+    canvas { display: block; }
+    #gosterge { position: fixed; top: max(16px, env(safe-area-inset-top)); left: 20px; right: 20px; display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; pointer-events: none; }
+    #kol { position: fixed; left: 0; bottom: 0; width: 50%; height: 60%; display: none; touch-action: none; }
+    @media (pointer: coarse) { #kol { display: block; } }
+    #perde { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; text-align: center; padding: 24px; background: #0a1020b0; }
+    #perde[hidden] { display: none; }
+    #perde h1 { margin: 0; font-size: clamp(32px, 7vw, 60px); }
+    #perde p { margin: 0; max-width: 34ch; font-weight: 400; }
+    button { font: inherit; padding: 14px 34px; border: 0; border-radius: 8px; background: #ffb84a; color: #221400; cursor: pointer; }
+    button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <div id="gosterge"><span id="puan">0</span><span id="sure">45</span></div>
+  <div id="kol"></div>
+  <div id="perde">
+    <h1 id="baslik">Küre Avı</h1>
+    <p id="aciklama">Süre dolmadan küreleri topla. Ok tuşları, WASD ya da ekran kolu.</p>
+    <button id="basla">Oyna</button>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "oyun",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "nipplejs": "1.0.4",
+    "postprocessing": "6.39.6",
+    "three": "0.187.0",
+    "zzfx": "1.4.0"
+  },
+  "devDependencies": { "vite": "8.4.6", "vite-plugin-singlefile": "2.3.4" }
+}
